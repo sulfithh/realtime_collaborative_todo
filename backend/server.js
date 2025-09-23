@@ -28,6 +28,7 @@ const taskRoutesFactory = require('./routes/tasks');
 app.use('/api/tasks', taskRoutesFactory(io));
 
 // Socket auth via handshake (JWT)
+// Socket.IO Authentication Middleware
 const jwt = require('jsonwebtoken');
 io.use(async (socket, next) => {
   try {
